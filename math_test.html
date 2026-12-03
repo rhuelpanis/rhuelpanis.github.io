@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Math Test</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon" href="favicon.ico">
 </head>
 <body>
     <div class="p-4" id="multiplication">
@@ -139,8 +140,8 @@
                 // alert('Correct!');
                 document.getElementById('multiCorrect').textContent = parseInt(document.getElementById('multiCorrect').textContent) + 1;
                 generateQuestionMulti();
-                if (parseInt(document.getElementById('multiCorrect').textContent - document.getElementById('multiIncorrect').textContent) >= 30) {
-                    alert("You have reached 30 net correct answers! Let's proceed to division!");
+                if (parseInt(document.getElementById('multiCorrect').textContent - document.getElementById('multiIncorrect').textContent) >= 15) {
+                    alert("You have reached 15 net correct answers! Let's proceed to division!");
                     document.getElementById('division').style.display = 'block';
                     document.getElementById('multiplication').style.display = 'none';
                     document.getElementById('table').style.display = 'none';
@@ -185,8 +186,8 @@
                 // alert('Correct!');
                 document.getElementById('divCorrect').textContent = parseInt(document.getElementById('divCorrect').textContent) + 1;
                 generateQuestionDivi();
-                if (parseInt(document.getElementById('divCorrect').textContent - document.getElementById('divIncorrect').textContent) >= 30) {
-                    alert("You have reached 30 net correct answers! Let's proceed to multiplication table!");
+                if (parseInt(document.getElementById('divCorrect').textContent - document.getElementById('divIncorrect').textContent) >= 15) {
+                    alert("You have reached 15 net correct answers! Let's proceed to multiplication table!");
                     document.getElementById('division').style.display = 'none';
                     document.getElementById('multiplication').style.display = 'none';
                     document.getElementById('table').style.display = 'block';
