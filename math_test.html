@@ -140,7 +140,7 @@
                 // alert('Correct!');
                 document.getElementById('multiCorrect').textContent = parseInt(document.getElementById('multiCorrect').textContent) + 1;
                 generateQuestionMulti();
-                if (parseInt(document.getElementById('multiCorrect').textContent - document.getElementById('multiIncorrect').textContent) >= 15) {
+                if (parseInt(document.getElementById('multiCorrect').textContent - document.getElementById('multiIncorrect').textContent) >= 2) {
                     alert("You have reached 15 net correct answers! Let's proceed to division!");
                     document.getElementById('division').style.display = 'block';
                     document.getElementById('multiplication').style.display = 'none';
@@ -186,7 +186,7 @@
                 // alert('Correct!');
                 document.getElementById('divCorrect').textContent = parseInt(document.getElementById('divCorrect').textContent) + 1;
                 generateQuestionDivi();
-                if (parseInt(document.getElementById('divCorrect').textContent - document.getElementById('divIncorrect').textContent) >= 15) {
+                if (parseInt(document.getElementById('divCorrect').textContent - document.getElementById('divIncorrect').textContent) >= 2) {
                     alert("You have reached 15 net correct answers! Let's proceed to multiplication table!");
                     document.getElementById('division').style.display = 'none';
                     document.getElementById('multiplication').style.display = 'none';
